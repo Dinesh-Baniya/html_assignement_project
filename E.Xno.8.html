@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CHANGE HTML ELEMENT CONTENT</title>
+</head>
+
+<body style="background-color: lightcyan; font-family: Arial, sans-serif;">
+    <h1 align="center" style="color: darkblue;">CHANGE THE CONTENT OF HTML ELEMENTS USING JAVASCRIPT</h1>
+
+    <h2 id="heading" align="center" style="color: green;">Welcome to Web Development Lab</h2>
+    <p id="para" align="center" style="font-size: 18px;">This is the original paragraph text before changing.</p>
+
+    <div align="center">
+        <button onclick="changeContent()" style="background-color: lightgreen; padding: 10px 20px; font-size: 16px; border-radius: 10px;">
+            Click Here to Change Content
+        </button>
+    </div>
+
+    <script>
+        // Function to change the content and style of HTML elements
+        function changeContent() {
+            // Changing text content
+            document.getElementById("heading").innerHTML = "Content Changed Successfully!";
+            document.getElementById("para").innerHTML = "This paragraph text has been changed using JavaScript DOM manipulation.";
+
+            // Changing style properties
+            document.getElementById("heading").style.color = "red";
+            document.getElementById("para").style.color = "blue";
+            document.getElementById("para").style.fontWeight = "bold";
+        }
+    </script>
+</body>
+
+</html>

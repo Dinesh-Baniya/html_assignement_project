@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Layout Website</title>
+    <link rel="stylesheet" href="exam2.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            text-align: center;
+            color: darkblue;
+            background: lightcyan;
+        }
+        
+        .note {
+            border: 1px dashed blue;
+            padding: 8px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header with Inline Style -->
+    <header style="background:navy; color:white; text-align:center; padding:10px;">
+        <h1>My Sample Website</h1>
+    </header>
+
+    <!-- Navigation Bar -->
+    <nav class="nav">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Service</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Float Example -->
+    <section class="float-sec">
+        <img src="https://via.placeholder.com/120" class="float-img">
+        <p>This text wraps around the image using <b>float</b> property.</p>
+        <div class="clear"></div>
+    </section>
+
+    <h2>Flex Layout</h2>
+    <div class="flex">
+        <div>Box 1</div>
+        <div>Box 2</div>
+        <div>Box 3</div>
+    </div>
+
+    <h2>Grid Layout</h2>
+    <div class="grid">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+    </div>
+
+    <div class="note">This box uses <b>Internal CSS</b>.</div>
+
+    <footer>
+        <p>&copy; 2025 My Website | Dinesh</p>
+    </footer>
+</body>
+
+</html>

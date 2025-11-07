@@ -1,0 +1,95 @@
+/* External CSS */
+
+
+/* Body */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+
+/* Navigation Bar using Flexbox */
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    background-color: #444;
+}
+
+.navbar a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: #666;
+}
+
+
+/* Float Example */
+
+.float-section {
+    padding: 20px;
+}
+
+.float-img {
+    float: left;
+    margin-right: 15px;
+    border-radius: 8px;
+}
+
+.clear {
+    clear: both;
+}
+
+
+/* Flexbox Layout */
+
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #d0ebff;
+    padding: 10px;
+}
+
+.box {
+    background-color: #60a5fa;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+
+/* Grid Layout */
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+
+.grid-item {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+
+/* Footer */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 8px;
+    margin-top: 20px;
+}

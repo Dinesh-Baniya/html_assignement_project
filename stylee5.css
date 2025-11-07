@@ -1,0 +1,92 @@
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    margin: auto;
+    border: 3px solid #444;
+    border-radius: 12px;
+    box-shadow: 0 0 10px #aaa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+    background-color: #0288d1;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #004d40;
+}
+
+nav ul li {
+    float: left;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    padding: 14px 18px;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #26a69a;
+}
+
+.float-left {
+    float: left;
+    width: 45%;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.float-right {
+    float: right;
+    width: 45%;
+    margin: 10px;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.clear {
+    clear: both;
+}
+
+.content::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.grid-item {
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #0288d1;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    border-top: 2px solid #004d40;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CSS Layout Website</title>
+    <!-- Link external stylesheet -->
+    <link rel="stylesheet" href="exam.css">
+
+    <!-- Internal CSS -->
+    <style>
+        h2 {
+            text-align: center;
+            color: darkblue;
+            background-color: lightcyan;
+            padding: 8px;
+        }
+        
+        .internal-note {
+            border: 2px dashed blue;
+            background-color: #eef;
+            margin: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header with Inline Style -->
+    <header style="background-color:darkslateblue; color:white; text-align:center; padding:15px;">
+        <h1>My Sample Website</h1>
+    </header>
+
+    <!-- Navigation Bar (Flexbox) -->
+    <nav class="navbar">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Float Example -->
+    <section class="float-section">
+        <img src="https://via.placeholder.com/150" class="float-img" alt="Sample">
+        <p>This paragraph is beside an image using <b>float</b>. The text wraps around the image. Float helps place elements side by side.</p>
+        <div class="clear"></div>
+    </section>
+
+    <h2>Flexbox Layout</h2>
+    <section class="flex-container">
+        <div class="box">Flex 1</div>
+        <div class="box">Flex 2</div>
+        <div class="box">Flex 3</div>
+    </section>
+
+    <h2>Grid Layout</h2>
+    <section class="grid-container">
+        <div class="grid-item">Grid 1</div>
+        <div class="grid-item">Grid 2</div>
+        <div class="grid-item">Grid 3</div>
+        <div class="grid-item">Grid 4</div>
+    </section>
+
+    <div class="internal-note">
+        <p>This box is styled using <b>internal CSS</b>.</p>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 My Website | Created by Dinesh</p>
+    </footer>
+</body>
+
+</html>

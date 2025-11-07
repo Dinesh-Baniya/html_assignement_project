@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Form Validation using JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            margin: 40px;
+        }
+        
+        h2 {
+            text-align: center;
+            color: navy;
+        }
+        
+        form {
+            background-color: #ffffff;
+            width: 400px;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+        
+        label {
+            font-weight: bold;
+        }
+        
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 6px 0 15px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+        
+        .error {
+            color: red;
+            font-size: 14px;
+        }
+        
+        .success {
+            color: green;
+            font-weight: bold;
+            text-align: center;
+        }
+        
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+            border: none;
+            width: 100%;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background-color: #0066cc;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Form Validation using JavaScript</h2>
+    <form id="myForm" onsubmit="return validateForm()">
+        <label>Username:</label>
+        <input type="text" id="username">
+        <div class="error" id="userError"></div>
+
+        <label>Password:</label>
+        <input type="password" id="password">
+        <div class="error" id="passError"></div>
+
+        <label>Email:</label>
+        <input type="text" id="email">
+        <div class="error" id="emailError"></div>
+
+        <label>Phone:</label>
+        <input type="text" id="phone">
+        <div class="error" id="phoneError"></div>
+
+        <button type="submit">Register</button>
+        <p class="success" id="successMsg"></p>
+    </form>
+
+    <script>
+        function validateForm() {
+            // Reset all error messages
+            document.getElementById("userError").innerHTML = "";
+            document.getElementById("passError").innerHTML = "";
+            document.getElementById("emailError").innerHTML = "";
+            document.getElementById("phoneError").innerHTML = "";
+            document.getElementById("successMsg").innerHTML = "";
+
+            // Get input values
+            var username = document.getElementById("username").value.trim();
+            var password = document.getElementById("password").value;
+            var email = document.getElementById("email").value.trim();
+            var phone = document.getElementById("phone").value.trim();
+
+            var valid = true;
+
+            // Step 3: Validate Username
+            if (username === "" || !isNaN(username)) {
+                alert("Username must not be empty or only numeric");
+                valid = false;
+            }
+
+            // Step 4: Validate Password
+            var passwordPattern = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$/;
+            if (!passwordPattern.test(password)) {
+                document.getElementById("passError").innerHTML = "Weak password! Must include upper, lower, digit, special char, and ≥8 chars";
+                valid = false;
+            } else {
+                document.getElementById("passError").innerHTML = "Strong password";
+                document.getElementById("passError").style.color = "green";
+            }
+
+            // Step 5: Validate Email
+            var emailPattern = /^[\w.-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+            if (!emailPattern.test(email)) {
+                alert("Please enter a valid email address");
+                valid = false;
+            }
+
+            // Step 6: Validate Phone
+            var phonePattern = /^[0-9]{10}$/;
+            if (!phonePattern.test(phone)) {
+                document.getElementById("phoneError").innerHTML = "Phone number must be 10 digits and numeric";
+                valid = false;
+            }
+
+            // Step 7: Final Submission
+            if (valid) {
+                document.getElementById("successMsg").innerHTML = "Form submitted successfully!";
+                return true; // allow form submission
+            } else {
+                return false; // prevent form submission
+            }
+        }
+    </script>
+</body>
+
+</html>

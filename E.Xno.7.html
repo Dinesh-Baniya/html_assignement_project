@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>SUM OF NATURAL NUMBERS</title>
+</head>
+
+<body style="background-color: lightyellow; font-family: Arial, sans-serif;">
+    <h1 align="center" style="color: darkblue;">SUM OF NATURAL NUMBERS</h1>
+    <h2 align="center" id="num" style="color: green;"></h2>
+
+    <script>
+        // Prompt user to enter a number
+        const n = parseInt(prompt("Enter a number to find the sum of natural numbers:"));
+
+        // Initialize sum variable
+        let sum = 0;
+
+        // Loop to calculate sum of natural numbers
+        for (let i = 1; i <= n; i++) {
+            sum += i;
+        }
+
+        // Display the result on the webpage
+        document.getElementById("num").innerHTML = "Sum of " + n + " natural numbers is " + sum;
+    </script>
+</body>
+
+</html>
